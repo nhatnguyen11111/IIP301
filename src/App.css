@@ -1,0 +1,8 @@
+.App {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: radial-gradient(circle at top left, rgba(255, 192, 203, 0.2), transparent 60%);
+}

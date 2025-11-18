@@ -1,0 +1,251 @@
+﻿________________
+
+
+
+1. ___ is the internationally recognized codification of rules unifying banking practice regarding documentary credits.
+A. UCP
+B. ICC
+C. COD
+D. URC
+2. A ___ is similar to an international cash on delivery (COD). The seller ships goods to the buyer but sends the documents, including the bill of lading (title document), through the banks with instructions to release them to the buyer only upon payment.
+A. documentary collection
+B. letter of credit
+C. cash in advance
+D. open account
+3. Which of the following statements is true: 
+A. URC 522 automatically governs all collections.
+B. URC 522 takes precedence over local laws and regulations in relation to the operation of documentary collections.
+C. Banks can decide whether they wish to handle any collection instruction they receive on a case-by-case basis.
+4. ___ is a transport document covering ocean port-to-port shipments. It is not a title document, is not negotiable and cannot be endorsed. 
+A. Export License
+B. A shipper's order bill of lading
+C. A non-negotiable sea waybill
+D. Air waybill
+5. Means of settlement are: 
+A. settlement by payment, settlement by negotiation, settlement by acceptance
+B. settlement by acceptance, settlement by negotiation
+C. settlement by payment, settlement by negotiation
+D. settlement by acceptance, settlement by payment
+6. A copy of the packing list is often attached to the shipment itself and another copy sent directly to the consignee to assist in checking the shipment when received. It is also called ___. 
+A. Inspection Certificate
+B. Export License
+C. Certificate of Origin
+D. A bill of parcels
+7. ___ gives the buyer and/or issuing bank the ability to amend or cancel the credit at any time right up to the moment of intended payment without approval by, or notice to, the seller. 
+A. A revocable documentary credit
+B. A documentary collection
+C. A transaction document
+D. An irrevocable documentary credit
+8. Bankers' acceptances are generally short-term, that is up to ___. 
+A. 180 days
+B. 90 days
+C. 60 days
+D. 30 days
+9. ___ is a notation on a bill of lading indicating that the goods have in fact been loaded on board or shipped on a named vessel. 
+A. Courier Receipt
+B. Charter Party Bill of Lading
+C. Export License
+D. "On board"
+10. In Incoterms 2020, this term means that the seller delivers when the goods are on board the vessel at the named port of shipment. This means the buyer has to bear all costs and risks to the goods from that point. The seller must clear the goods for export. What is this term?
+A. EXW
+B. FCA
+C. FOB
+D. CIF
+   11. ___ is used by a "middleman" who acts as an intermediary between a buyer and a seller to earn a profit for structuring the transaction. 11
+A. A revolving documentary credit
+B. A red clause documentary credit
+C. A standby documentary credit
+D. A transferable credit
+   12. If a documentary credit does not contain a confirmation request by the issuing bank, and in this case the beneficiary and the advising bank make an independent agreement that adds the advising bank's confirmation to the credit for a fee, it is called: 12
+A. noisy confirmation
+B. silent confirmation
+C. open confirmation
+D. free confirmation
+   13. The cost and particulars of ___ will be of concern to the seller, especially when the terms of the contract specify that the seller is responsible for this cost to the buyer's door or to the port of entry of the buyer's country. 13
+A. Purchasing
+B. Transportation
+C. Brokering
+D. Advertising
+   14. The Uniform Customs and Practice for Documentary Credits (UCP) is issued by: 14
+A. International Chamber of Commerce (Paris)
+B. World Bank
+C. International Monetary Fund
+D. United Nations
+   15. Availability refers to the availability of funds to the beneficiary (seller) after presentation of documents under the credit. Each of the following forms of payment availability must be specified in the original credit, and be accepted by the ___. 15
+A. Buyer
+B. Seller
+C. Bank
+D. Importer
+   16. If L/C indicates "About 100 tons of silicon gel at USD500 per ton", what is the maximum amount that could be drawn under this L/C? 16
+A. USD50,000
+B. USD55,000
+C. USD60,000
+D. USD52,500
+   17. Main parties to a documentary collection transaction are: 17
+A. Drawee, Drawer, Remitting bank only
+B. Drawee, Presenting/Collecting bank, Remitting bank only
+C. Drawee, Drawer, Presenting/Collecting bank only
+D. Drawee, Drawer, Presenting/Collecting bank, Remitting bank
+   18. Which of the following statements is true in CFR (Incoterms 2020)? 18
+A. Seller must pay the costs and freight necessary to bring the goods to the named port of destination, but the risks of loss or damage, as well as any additional costs due to events occurring after the time of delivery, are transferred from seller to buyer.
+B. The seller must clear for import in buyer's country.
+C. The seller must take the risks of loss or damage until the goods arrived at port of destination.
+D. The seller has an obligation to cover the insurance of goods.
+   19. What do the Incoterms rules define in international transactions for the sale of goods? 19
+A. The legal jurisdiction for disputes between buyers and sellers
+B. The currency exchange rate for international payments
+C. The obligations, risk, and costs of buyers and sellers
+D. The quality standards for goods being sold internationally
+   20. ___ is a transport document covering port-to-port shipments of goods issued by a party chartering a vessel. 2021
+A. Charter party Bill of lading22
+B. Air waybill23
+C. Non-negotiable sea waybill24
+D. Multimodal transport documents25
+   21. When do banker's acceptan26ces become money market instruments? 27
+A. When they are accepted by a major bank
+B. When they are signed by a person
+C. When they are accepted by a institution
+D. When they are signed by a company
+   22. In almost all business transactions, the buyer would prefer to obtain easy and free long-term credit. In many instances, the buyer will not possess sufficient working capital to make an outright cash purchase of goods. What is the concern of the buyer in international transactions according to above statement? 28
+A. Lag time
+B. Timeliness of receipt of goods
+C. Financing the transaction
+D. Condition of goods
+   23. What does an irrevocable straight documentary credit commit the issuing bank to do? 29
+A. Honor only drafts or documents presented by the buyer.
+B. Honor only drafts or documents presented by the importer.
+C. Honor only drafts or documents as presented by the beneficiary of the credit.
+D. Reject drafts or documents presented by the seller
+   24. ___ is one where the original beneficiary transfers all or part of the proceeds of an existing credit to another party (typically the ultimate supplier of the goods). It is normally used by middlemen as a financing tool. 30
+A. A transferable credit
+B. A Standby credit
+C. A red clause credit
+D. A Confirmed credit
+   25. A United States exporter ships goods with value of USD 100,000 to a Vietnamese importer. Payment must be made in USD. At the time of shipment, 1 USD = 22.100 VND. However, at the time of payment (for example, 30 days after shipment date), the exchange rate has changed to 1 USD = 22.050 VND. In this case, who gets the benefit of currency fluctuation? 31
+A. A Vietnamese importer
+B. A United States exporter
+C. A broker
+D. None of these
+   26. What should the buyer ensure before opening a documentary credit, as stated in the statement? 32
+A. Delegate responsibility to the seller for determining goods description and quantities.
+B. Agree with the seller on some particulars but not all.
+C. Reach agreement with the seller on all particulars, including goods description, quantities, unit price, terms of sale, shipment schedule, and documents to be presented.
+D. Request the seller to provide details after the credit is opened.
+   27. Which of the following is correct? 33
+A. Utilization is the process of the seller opening a bank account.
+B. Utilization is the process of the seller shipping the goods, presenting documentation and getting paid.
+C. Utilization is the process of the seller shipping the goods.
+D. Utilization is the process of the seller shipping the goods, presenting documentation and opening a bank account
+   28. In documentary collections, which party presents the documents to the buyer and collects cash payment or a promise to pay in the future (a bill of exchange) from the buyer (drawee of the draft) in exchange for the documents? 34
+A. The Principal
+B. The Remitting Bank
+C. The Collecting or Presenting Bank
+D. The Drawee
+   29. Which Incoterm below does not belong to Group F? 35
+A. FCA
+B. FAS
+C. FOB
+D. FAF
+   30. The most recent updated international publication for documentary credits established by ICC: 36
+A. UCP No. 522
+B. URC No. 522
+C. UCP No. 600
+D. UCP No. 500
+   31. The role of the principal party in documentary collections: 37
+A. Prepares documents and submits them to the remitting bank with collection order for payment from the buyer
+B. Prepares documents and submits them to the remitting bank for payment from the buyer.
+C. Prepares documents and submits them to the collecting bank for payment from the buyer.
+D. Prepares documents and submits them to the collecting bank with collection order for payment from the buyer
+   32. Which entity primarily assumes the responsibility of issuing a draft? 38
+A. The Singapore company buying coffee from Thailand
+B. The Vietnam company selling coffee to the U.S.
+C. The Philippines insurance company
+D. The Vietnam shipping company
+   33. A ___ documentary credit is one where the beneficiary may request that part of the proceeds (payment) of the credit be transferred to one or more other parties who become second beneficiaries. 39
+A. foreign exchange
+B. back-to-back
+C. original
+D. transferable
+   34. In what situation is an unconfirmed documentary credit likely acceptable to the seller? 40
+A. When dealing with an unknown issuing bank.
+B. When dealing with a small issuing bank.
+C. When dealing with a readily identifiable issuing bank in a developed country.
+D. When dealing with an issuing bank in a foreign country.
+   35. In a sales contract, this provision defines what is being bought and sold. This provision often includes the number of units or quantity, the type and quality. What is this provision? 41
+A. Documentation provision
+B. Payment provision
+C. Goods provision
+D. Governing Law provision
+   36. In documentary collection, which of the following is NOT the duty of the buyer (drawee)? 42
+A. Make a payment if the term of the collection is D/P
+B. Receive the documents and takes possession of the shipment
+C. Prepare documents and sends them to the bank to claim payment
+D. Signs an acceptance (promise to pay at a future date) if the term of the collection is D/A
+   37. A shipment of encyclopedias published in the United States languished in customs in Calcutta because a map of India showed the "de facto" border with Pakistan, indicating Pakistan's gains from a long-simmering boarder war, rather than the government approved map that indicates all the territory as part of India, is one of which risk? 43
+A. Financial Risk
+B. Transportation Risk
+C. Legal Risk
+D. Delivery Risk
+   38. ___ usually sends the original documentary credit to the seller (called the beneficiary) through an advising bank, which may be a branch or correspondent bank of the opening bank. 44
+A. The Applicant
+B. The Issuing Bank
+C. The Advising Bank
+D. The Beneficiary
+   39. The fundamental principle of documentary credit is that banks deals in goods and not in documents. 4546
+A. True47
+B. False48
+   40. In dealing with a readily identifiable issuing bank in a developed country, ___ is probably an acceptable, safe and less expensive instrument for most sellers. 4950
+A. An unconfirmed documentary credit51
+B. A confirmed documentary Credit52
+C. A confirmed and transferable letter of credit53
+D. None of these54
+   41. An ___ documentary credit conveys a commitment by the issuing bank to honor drafts or documents as presented by the beneficiary or any third parties who might negotiate or purchase the beneficiary's drafts or documents as presented under the documentary credit. 55
+A. irrevocable negotiation
+B. irrevocable straight
+C. revocable
+D. revocable straight
+   42. Buyers do not want to use this method of payment because it brings them the greatest risk. In fact, this type of payment constitutes a small proportion of payments made in international transactions. What is this payment method? 56
+A. Open Account
+B. Cash in advance
+C. Documentary Collections
+D. Letter of Credit
+   43. Under an ___ documentary credit only the issuing bank assumes the undertaking to pay, thus payment is the sole responsibility of the issuing bank. 57
+A. unconfirmed
+B. confirmed
+C. revocable
+D. irrevocable
+   44. ___ provides the seller with the most security but leaves the buyer at great risk that the seller will not comply with all the terms of the contract. 58
+A. Open Account
+B. Letter of Credit
+C. Documentary Collections
+D. Cash in advance
+   45. ___ is a new documentary credit opened in favor of another beneficiary on the basis of an already existing, irrevocable, non-transferable documentary credit. 59
+A. A revolving documentary credit
+B. A back-to-back documentary credit
+C. A standby documentary credit
+D. A Red clause documentary credit
+   46. There are three common methods of hedging: 60
+A. Forward Market Hedge, Money Market Hedge, Options Market
+B. Forward Market Hedge, Labor Market Hedge, Options Market
+C. Forward Market Hedge, Money Market Hedge, Competitive Market
+D. Upward Market Hedge, Money Market Hedge, Options Market
+   47. In Incoterms 2020, which term means that the seller delivers when the goods are placed alongside the vessel at the named port of shipment? 61
+A. FOB
+B. FCA
+C. CFR
+D. FAS
+   48. ___ wants (typically) the seller to bear the transportation and insurance costs and to have the goods delivered to a local, home-country delivery point where ownership is assumed. 6263
+A. Importer64
+B. Exporter65
+C. Producer66
+D. Banker67
+   49. A documentary 68credit is the written promise of a bank, undertaken on behalf of a ___ to pay a ___ amount specified in the credit provided the seller complies with the terms and conditions set forth in the credit. 69
+A. buyer, seller
+B. seller, buyer
+C. seller, bank
+D. buyer, bank
+   50. When the reputation of the issuing bank is strong enough to give confidence to the seller that he will get paid, which following statement is the most reasonable? 70
+A. He can use an unconfirmed L/C.
+B. He should refuse the L/C issued by such issuing bank.
+C. He should request the applicant to change the issuing bank
+D. All of these

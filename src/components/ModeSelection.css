@@ -1,0 +1,235 @@
+.mode-selection {
+  width: 100%;
+  max-width: 1100px;
+  padding: 40px 48px 50px;
+  border-radius: 36px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.9), rgba(255, 214, 229, 0.85));
+  box-shadow: 0 25px 70px rgba(244, 114, 182, 0.35);
+  overflow: hidden;
+  position: relative;
+  animation: fadeIn 0.6s ease-out;
+}
+
+.mode-selection::before,
+.mode-selection::after {
+  content: '';
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(251, 113, 133, 0.4), transparent 65%);
+  filter: blur(20px);
+  z-index: 0;
+  animation: orbDrift 12s ease-in-out infinite alternate;
+}
+
+.mode-selection::before {
+  top: -80px;
+  left: -40px;
+}
+
+.mode-selection::after {
+  bottom: -90px;
+  right: -60px;
+  animation-delay: 2s;
+}
+
+.mode-container {
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.title {
+  font-size: clamp(2.35rem, 4vw, 3.4rem);
+  color: #6c0d3d;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.subtitle {
+  font-size: 1.15rem;
+  color: #a11f5a;
+  margin-bottom: 46px;
+}
+
+.modes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 32px;
+}
+
+.mode-card {
+  position: relative;
+  border-radius: 28px;
+  padding: 38px 34px 34px;
+  background: linear-gradient(155deg, rgba(255, 255, 255, 0.95), rgba(255, 240, 245, 0.85));
+  border: 1px solid rgba(252, 231, 243, 0.95);
+  box-shadow: 0 18px 40px rgba(244, 114, 182, 0.18);
+  cursor: pointer;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  overflow: hidden;
+}
+
+.mode-card::after {
+  content: '';
+  position: absolute;
+  inset: 1px;
+  border-radius: 26px;
+  background: radial-gradient(circle at top, rgba(255, 255, 255, 0.7), transparent 60%);
+  pointer-events: none;
+}
+
+.floating-card {
+  animation: floatCard 6s ease-in-out infinite;
+}
+
+.floating-card:nth-child(2) {
+  animation-delay: 1.5s;
+}
+
+.mode-card:hover {
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: 0 35px 60px rgba(244, 114, 182, 0.35);
+}
+
+.mode-icon {
+  width: 78px;
+  height: 78px;
+  border-radius: 22px;
+  margin: 0 auto 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 18px 35px rgba(244, 114, 182, 0.3);
+}
+
+.mode-icon::after {
+  content: '';
+  position: absolute;
+  inset: -12px;
+  border-radius: 30px;
+  background: radial-gradient(circle, rgba(251, 113, 133, 0.2), transparent 70%);
+  animation: pulseGlow 3s ease-in-out infinite;
+  z-index: -1;
+}
+
+.mode-icon--instant {
+  background: linear-gradient(135deg, #ff9a9e, #fecfef);
+}
+
+.mode-icon--exam {
+  background: linear-gradient(135deg, #f472b6, #fda4af);
+}
+
+.mode-icon-svg {
+  width: 42px;
+  height: 42px;
+  filter: drop-shadow(0 8px 18px rgba(15, 118, 220, 0.4));
+}
+
+.mode-card h2 {
+  font-size: 1.85rem;
+  color: #7a0943;
+  margin-bottom: 14px;
+}
+
+.mode-card p {
+  color: #a11f5a;
+  font-size: 1rem;
+  margin-bottom: 28px;
+  line-height: 1.55;
+}
+
+.mode-btn {
+  background: linear-gradient(120deg, #ff9a9e, #fecfef, #fda085);
+  background-size: 200% 200%;
+  color: #ffffff;
+  border: none;
+  padding: 14px 44px;
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: 0 14px 35px rgba(244, 114, 182, 0.35);
+  animation: gradientShift 5s ease infinite;
+}
+
+.mode-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 20px 38px rgba(244, 114, 182, 0.45);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatCard {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes pulseGlow {
+  0%,
+  100% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes orbDrift {
+  0% {
+    transform: translateY(0px);
+  }
+  100% {
+    transform: translateY(40px);
+  }
+}
+
+@media (max-width: 768px) {
+  .mode-selection {
+    padding: 28px 22px 36px;
+    border-radius: 28px;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+  }
+
+  .modes {
+    grid-template-columns: 1fr;
+  }
+
+  .mode-card {
+    padding: 30px 26px 28px;
+  }
+}
